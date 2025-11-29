@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACU Home</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        /* شريط التنقل العلوي */
+        .navbar {
+            width: 100%;
+            background: white;
+            display: flex;
+            align-items: center;
+            padding: 10px 25px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .navbar img {
+            width: 50px;
+            margin-left: 20px;
+        }
+        
+        .navbar a {
+            margin-left: 20px;
+            font-size: 18px;
+            text-decoration: none;
+            color: #333;
+        }
+        
+        /* المحتوى الرئيسي */
+        .container {
+            padding: 30px 40px;
+            flex: 1;
+        }
+        
+        h1 {
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+        
+        /* قسم المستويات */
+        .levels-section {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .section-title {
+            font-size: 20px;
+            font-weight: bold;
+        }
+        
+        .search-box {
+            display: flex;
+            align-items: center;
+            background: #f5f7fa;
+            border-radius: 4px;
+            padding: 5px 10px;
+        }
+        
+        .search-box input {
+            border: none;
+            background: transparent;
+            outline: none;
+            padding: 5px;
+            width: 200px;
+        }
+        
+        .levels-list {
+            list-style-type: none;
+        }
+        
+        .levels-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+        }
+        
+        .levels-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .levels-list li:hover {
+            color: #0A57FF;
+        }
+
+        /* الفوتر المبسط */
+        .footer {
+            background: #333;
+            color: white;
+            padding: 15px 40px;
+            margin-top: auto;
+            text-align: center;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- شريط التنقل العلوي -->
+    <div class="navbar">
+        <img src="C:\Users\Elmodather\Desktop\LMS\Images\logo.png" alt="Logo">
+        <a href="index.html">Home</a>
+        <a href="#">Dashboard</a>
+        <a href="#">My courses</a>
+    </div>
+
+    <!-- قسم المستويات -->
+    <div class="container">
+        <h1>Levels</h1>
+        
+        <div class="levels-section">
+            <div class="section-header">
+                <div class="section-title">Levels</div>
+                <div class="search-box">
+                    <input type="text" placeholder="Search courses">
+                </div>
+            </div>
+            
+            <ul class="levels-list">
+                <li onclick="window.location.href='Level1.html'">Level 1</li>
+                <li onclick="window.location.href='Level2.html'">Level 2</li>
+                <li onclick="window.location.href='Level3.html'">Level 3</li>
+                <li onclick="window.location.href='Level4.html'">Level 4</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- الفوتر المبسط -->
+    <footer class="footer">
+        <p>&copy; 2025 Ahram canadian university. All rights reserved.</p>
+    </footer>
+</body>
+</html>

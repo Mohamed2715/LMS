@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 2 - ACU</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        /* شريط التنقل العلوي */
+        .navbar {
+            width: 100%;
+            background: white;
+            display: flex;
+            align-items: center;
+            padding: 10px 25px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .navbar img {
+            width: 50px;
+            margin-left: 20px;
+        }
+        
+        .navbar a {
+            margin-left: 20px;
+            font-size: 18px;
+            text-decoration: none;
+            color: #333;
+        }
+        
+        /* المحتوى الرئيسي */
+        .container {
+            padding: 30px 40px;
+            flex: 1;
+        }
+        
+        /* شريط العنوان والبحث */
+        .page-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+        
+        .breadcrumb {
+            font-size: 18px;
+            color: #666;
+        }
+        
+        .search-box {
+            display: flex;
+            align-items: center;
+            background: white;
+            border-radius: 4px;
+            padding: 8px 15px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .search-box input {
+            border: none;
+            background: transparent;
+            outline: none;
+            padding: 5px;
+            width: 200px;
+        }
+        
+        /* قسم الكورسات */
+        .courses-section {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        
+        .section-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .course-card {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            border: 1px solid #e9ecef;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+        
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .course-image {
+            width: 100%;
+            height: 150px;
+            background-color: #ddd;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .course-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .level-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: #0A57FF;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        
+        .course-name {
+            font-size: 16px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        
+        /* الفوتر المبسط */
+        .footer {
+            background: #333;
+            color: white;
+            padding: 15px 40px;
+            margin-top: auto;
+            text-align: center;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- شريط التنقل العلوي -->
+    <div class="navbar">
+        <img src="C:\Users\Elmodather\Desktop\LMS\Images\logo.png" alt="Logo">
+        <a href="index.html">Home</a>
+        <a href="#">Dashboard</a>
+        <a href="#">My courses</a>
+    </div>
+
+    <!-- المحتوى الرئيسي -->
+    <div class="container">
+        <div class="page-header">
+            <div class="breadcrumb">Levels / Level 2</div>
+            <div class="search-box">
+                <input type="text" placeholder="Search courses">
+            </div>
+        </div>
+        
+        <!-- قسم الكورسات -->
+        <div class="courses-section">
+            <div class="section-title">Level 2 Courses</div>
+            
+            <div class="courses-grid">
+                <!-- كورس 1 -->
+                <div class="course-card" onclick="window.location.href='anycourse.html'">
+                    <div class="course-image">
+                        <img src="C:\Users\Elmodather\Desktop\LMS\Images\1.jpeg" alt="Event-Driven and reactive Programming">
+                        <div class="level-badge">Level 2</div>
+                    </div>
+                    <div class="course-name">Event-Driven and reactive Programming (Event-Driven Programming)</div>
+                </div>
+                
+                <!-- كورس 2 -->
+                <div class="course-card" onclick="window.location.href='anycourse.html'">
+                    <div class="course-image">
+                        <img src="C:\Users\Elmodather\Desktop\LMS\Images\2.jpeg" alt="principles of programming">
+                        <div class="level-badge">Level 2</div>
+                    </div>
+                    <div class="course-name">Principles of Programming</div>
+                </div>
+                
+                <!-- كورس 3 -->
+                <div class="course-card" onclick="window.location.href='anycourse.html'">
+                    <div class="course-image">
+                        <img src="C:\Users\Elmodather\Desktop\LMS\Images\3.jpeg" alt="Logic Design">
+                        <div class="level-badge">Level 2</div>
+                    </div>
+                    <div class="course-name">Logic Design</div>
+                </div>
+                
+                <!-- كورس 4 -->
+                <div class="course-card" onclick="window.location.href='anycourse.html'">
+                    <div class="course-image">
+                        <img src="C:\Users\Elmodather\Desktop\LMS\Images\4.jpeg" alt="Linear Algebra II">
+                        <div class="level-badge">Level 2</div>
+                    </div>
+                    <div class="course-name">Linear Algebra II</div>
+                </div>
+                
+                <!-- كورس 5 -->
+                <div class="course-card" onclick="window.location.href='anycourse.html'">
+                    <div class="course-image">
+                        <img src="C:\Users\Elmodather\Desktop\LMS\Images\5.jpeg" alt="Fundamentals of Management">
+                        <div class="level-badge">Level 2</div>
+                    </div>
+                    <div class="course-name">Fundamentals of Management</div>
+                </div>
+                
+                <!-- كورس 6 -->
+                <div class="course-card" onclick="window.location.href='anycourse.html'">
+                    <div class="course-image">
+                        <img src="C:\Users\Elmodather\Desktop\LMS\Images\6.jpeg" alt="Object oriented programming">
+                        <div class="level-badge">Level 2</div>
+                    </div>
+                    <div class="course-name">Object oriented programming (Fundamentals of Programming II)</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- الفوتر المبسط -->
+    <footer class="footer">
+        <p>&copy; 2025 Ahram canadian university. All rights reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course - ACU</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        /* شريط التنقل العلوي */
+        .navbar {
+            width: 100%;
+            background: white;
+            display: flex;
+            align-items: center;
+            padding: 10px 25px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .navbar img {
+            width: 50px;
+            margin-left: 20px;
+        }
+        
+        .navbar a {
+            margin-left: 20px;
+            font-size: 18px;
+            text-decoration: none;
+            color: #333;
+        }
+        
+        /* المحتوى الرئيسي */
+        .container {
+            padding: 30px 40px;
+            flex: 1;
+        }
+        
+        /* تبويبات الصفحة */
+        .course-tabs {
+            background: white;
+            border-radius: 8px 8px 0 0;
+            padding: 0 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            margin-bottom: 0;
+        }
+        
+        .tabs-list {
+            display: flex;
+            list-style: none;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        .tab {
+            padding: 15px 25px;
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s;
+            color: #0A57FF;
+            font-weight: bold;
+        }
+        
+        .tab.active {
+            border-bottom: 3px solid #0A57FF;
+            background-color: #f0f5ff;
+        }
+        
+        .tab:hover {
+            background: #f0f5ff;
+        }
+        
+        /* قسم الأسابيع */
+        .weeks-section {
+            background: white;
+            border-radius: 0 0 8px 8px;
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .weeks-list {
+            list-style: none;
+        }
+        
+        .week-item {
+            padding: 15px 20px;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .week-item:last-child {
+            border-bottom: none;
+        }
+        
+        .week-item:hover {
+            background: #f8f9fa;
+        }
+        
+        .week-dates {
+            font-weight: bold;
+            color: #333;
+        }
+        
+        /* الفوتر المبسط */
+        .footer {
+            background: #333;
+            color: white;
+            padding: 15px 40px;
+            margin-top: auto;
+            text-align: center;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- شريط التنقل العلوي -->
+    <div class="navbar">
+        <img src="C:\Users\Elmodather\Desktop\LMS\Images\logo.png" alt="Logo">
+        <a href="index.html">Home</a>
+        <a href="#">Dashboard</a>
+        <a href="#">My courses</a>
+    </div>
+
+    <!-- المحتوى الرئيسي -->
+    <div class="container">
+        <!-- تبويبات الصفحة -->
+        <div class="course-tabs">
+            <ul class="tabs-list">
+                <li class="tab active">Course</li>
+                <li class="tab">Participants</li>
+                <li class="tab">Grades</li>
+                <li class="tab">Competencies</li>
+            </ul>
+        </div>
+        
+        <!-- قسم الأسابيع -->
+        <div class="weeks-section">
+            <ul class="weeks-list">
+                <li class="week-item">
+                    <div class="week-dates">7 October - 13 October</div>
+                </li>
+                <li class="week-item">
+                    <div class="week-dates">14 October - 20 October</div>
+                </li>
+                <li class="week-item">
+                    <div class="week-dates">21 October - 27 October</div>
+                </li>
+                <li class="week-item">
+                    <div class="week-dates">28 October - 3 November</div>
+                </li>
+                <li class="week-item">
+                    <div class="week-dates">4 November - 10 November</div>
+                </li>
+                <li class="week-item">
+                    <div class="week-dates">11 November - 17 November</div>
+                </li>
+                <li class="week-item">
+                    <div class="week-dates">18 November - 24 November</div>
+                </li>
+                <li class="week-item">
+                    <div class="week-dates">25 November - 1 December</div>
+                </li>
+                <li class="week-item">
+                    <div class="week-dates">2 December - 8 December</div>
+                </li>
+                <li class="week-item">
+                    <div class="week-dates">9 December - 15 December</div>
+                </li>
+                <li class="week-item">
+                    <div class="week-dates">16 December - 22 December</div>
+                </li>
+                <li class="week-item">
+                    <div class="week-dates">23 December - 29 December</div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- الفوتر المبسط -->
+    <footer class="footer">
+        <p>&copy; 2025 Ahram canadian university. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // تفعيل التبويبات
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabs = document.querySelectorAll('.tab');
+            
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    // إزالة النشاط من جميع التبويبات
+                    tabs.forEach(t => t.classList.remove('active'));
+                    // إضافة النشاط للتبويب المختار
+                    this.classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
